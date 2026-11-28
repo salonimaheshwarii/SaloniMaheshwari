@@ -1,5 +1,5 @@
 /** @type {import('next').NextConfig} */
-const basePath = process.env.NODE_ENV === 'production' ? '/Saloni-Portfolio' : '';
+const basePath = process.env.NODE_ENV === 'production' ? '/SaloniMaheshwari' : '';
 
 const nextConfig = {
   output: 'export',

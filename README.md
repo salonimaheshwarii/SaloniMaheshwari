@@ -73,9 +73,9 @@ public/
   1. Push the changes to the `main` branch.
   2. Run `npm run deploy` from the repository. This builds the static site and publishes `out/` to the `gh-pages` branch.
   3. In the repository's **Settings → Pages**, choose **Deploy from a branch**, select `gh-pages` and `/ (root)`, then save.
-  4. Visit `https://salonimaheshwarii.github.io/Saloni-Portfolio/` after Pages finishes deploying.
+  4. Visit `https://salonimaheshwarii.github.io/SaloniMaheshwari/` after Pages finishes deploying.
 
-The production build uses `/Saloni-Portfolio` as its base path for the GitHub Pages project URL. Local development remains available at `http://localhost:3000/`.
+The production build uses `/SaloniMaheshwari` as its base path for the GitHub Pages project URL. Local development remains available at `http://localhost:3000/`.
 
 ### Notes
 - This project currently simulates 3D via CSS transforms and motion; `react-three-fiber` is available if you want real 3D scenes.
